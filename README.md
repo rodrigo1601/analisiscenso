@@ -25,7 +25,7 @@ analisiscenso/
 ├── assets/
 │   ├── css/styles.css
 │   ├── css/fonts.css          # @font-face local (sin CDN)
-│   ├── fonts/                 # Inter y Source Serif 4 en woff2
+│   ├── fonts/                 # IBM Plex Sans y Plex Serif en woff2
 │   ├── data/datos_censo_2022.json
 │   └── js/
 │       ├── data.js            # datos tipados (window.CENSO)
@@ -74,6 +74,6 @@ Luego visitar <http://localhost:8000>.
 - Datos: INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos.
 - Serie histórica: Dirección General de Estadística y Censos de Entre Ríos.
 - Gráficos: Chart.js 4.4.7 (MIT), incluido localmente.
-- Tipografías: Source Serif 4 e Inter, incluidas localmente en `assets/fonts/`.
+- Tipografías: IBM Plex Serif e IBM Plex Sans, incluidas localmente en `assets/fonts/`.
 
 Trabajo Práctico N.º 2 · IA Generativa · Nodo Tecnológico.

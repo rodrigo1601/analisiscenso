@@ -5,22 +5,21 @@
   if (!window.Chart) return;
 
   Chart.defaults.animation = false;
-  Chart.defaults.font.family = 'Inter, system-ui, -apple-system, "Segoe UI", sans-serif';
+  Chart.defaults.font.family = '"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif';
   Chart.defaults.font.size = 11;
-  Chart.defaults.color = "#3E4C59";
-  Chart.defaults.borderColor = "#E7E1D4";
+  Chart.defaults.color = "#2C3842";
+  Chart.defaults.borderColor = "#DDDFDA";
   Chart.defaults.plugins.legend.labels.boxWidth = 9;
   Chart.defaults.plugins.legend.labels.boxHeight = 9;
   Chart.defaults.plugins.legend.labels.usePointStyle = true;
   Chart.defaults.plugins.legend.labels.padding = 12;
-  Chart.defaults.plugins.tooltip.backgroundColor = "#12324D";
+  Chart.defaults.plugins.tooltip.backgroundColor = "#0D2B40";
   Chart.defaults.plugins.tooltip.titleColor = "#FFFFFF";
-  Chart.defaults.plugins.tooltip.bodyColor = "#E8EDF2";
+  Chart.defaults.plugins.tooltip.bodyColor = "#E8ECEF";
   Chart.defaults.plugins.tooltip.padding = 10;
   Chart.defaults.plugins.tooltip.cornerRadius = 8;
   Chart.defaults.plugins.tooltip.displayColors = true;
   Chart.defaults.plugins.tooltip.boxPadding = 4;
-  Chart.defaults.font.family = 'Inter, system-ui, -apple-system, "Segoe UI", sans-serif';
 
   /* Dibuja el valor al final de cada barra horizontal. */
   var valueLabels = {
@@ -45,8 +44,8 @@
           if (text === null || text === undefined || text === "") return;
 
           ctx.save();
-          ctx.font = opts.font || "600 10px Inter, system-ui, sans-serif";
-          ctx.fillStyle = (callbacks.colorFor && callbacks.colorFor(value, index, di)) || opts.color || "#3E4C59";
+          ctx.font = opts.font || '600 10px "IBM Plex Sans", system-ui, sans-serif';
+          ctx.fillStyle = (callbacks.colorFor && callbacks.colorFor(value, index, di)) || opts.color || "#2C3842";
           ctx.textBaseline = "middle";
 
           if (horizontal) {
@@ -85,17 +84,17 @@
 
   function palette() {
     return {
-      brand: "#12324D",
-      brandSoft: "rgba(18,50,77,.72)",
-      accent: "#9A7A3F",
-      accentSoft: "#C9AE79",
-      ink: "#16202A",
-      muted: "#5F6F7A",
-      line: "#DED8CC",
-      positive: "#1F6F5C",
-      negative: "#A6402D",
-      grid: "#EAE4D8",
-      series: ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00", "#9AA0A6"]
+      brand: "#0D2B40",
+      brandSoft: "rgba(13,43,64,.72)",
+      accent: "#8B6428",
+      accentSoft: "#B99A63",
+      ink: "#101820",
+      muted: "#5A6570",
+      line: "#C8C9C5",
+      positive: "#2C6A4F",
+      negative: "#913B2C",
+      grid: "#E1E2DE",
+      series: ["#1F5A78", "#A9762C", "#3D7051", "#6F5A7B", "#6E93A6", "#9B4A36", "#7B848B"]
     };
   }
 

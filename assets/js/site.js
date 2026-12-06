@@ -332,6 +332,10 @@
 
     var chips = document.querySelectorAll("#cocina-fuels button[data-fuel]");
     Array.prototype.forEach.call(chips, function (chip) {
+      var fuelKey = chip.getAttribute("data-fuel");
+      var fuel = null;
+      M.fuels.forEach(function (item) { if (item.key === fuelKey) fuel = item; });
+      chip.style.setProperty("--dot", fuel ? fuel.color : "#0D2B40");
       chip.addEventListener("click", function () {
         var value = chip.getAttribute("data-fuel");
         Array.prototype.forEach.call(chips, function (peer) {

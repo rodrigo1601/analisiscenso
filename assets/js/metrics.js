@@ -65,6 +65,16 @@
   var cat = null;
   provincias.forEach(function (p) { if (p.provincia === "Catamarca") cat = p; });
 
+  /* ---------- Densidad e internet ---------- */
+  var dispersion = rows("densidad-e-internet").map(function (row) {
+    return {
+      provincia: row.provincia,
+      short: row.provincia === "Ciudad Autónoma de Buenos Aires" ? "CABA" : row.provincia,
+      densidad: row.densidad,
+      internet: row.internet
+    };
+  });
+
   /* ---------- Catamarca vs país ---------- */
   var cvsp = rows("catamarca-vs-pais").map(function (row) {
     var label = row.indicador
@@ -247,12 +257,12 @@
   /* ---------- Cocina ---------- */
   var cocina = rows("cocina");
   var fuels = [
-    { key: "electricidad", label: "Electricidad", color: "#56B4E9" },
-    { key: "red", label: "Gas de red", color: "#0072B2" },
-    { key: "tubo", label: "Gas en tubo", color: "#009E73" },
-    { key: "garrafa", label: "Garrafa", color: "#E69F00" },
-    { key: "lena", label: "Leña o carbón", color: "#D55E00" },
-    { key: "otro", label: "Otro", color: "#9AA0A6" }
+    { key: "electricidad", label: "Electricidad", color: "#6E93A6" },
+    { key: "red", label: "Gas de red", color: "#1F5A78" },
+    { key: "tubo", label: "Gas en tubo", color: "#3D7051" },
+    { key: "garrafa", label: "Garrafa", color: "#A9762C" },
+    { key: "lena", label: "Leña o carbón", color: "#9B4A36" },
+    { key: "otro", label: "Otro", color: "#7B848B" }
   ];
   var cocinaTotales = {};
   fuels.forEach(function (fuel) {
@@ -288,6 +298,7 @@
     pphCat: pob.cat / hog.cat,
     densidadRel: share(cat.densidad, dens.ar),
     provincias: provincias,
+    dispersion: dispersion,
     cat: cat,
     cvsp: cvsp,
     serviceInfo: serviceInfo,

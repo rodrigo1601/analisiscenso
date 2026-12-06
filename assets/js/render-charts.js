@@ -15,8 +15,8 @@
         labels: ["Catamarca", "Resto del país"],
         datasets: [{
           data: [M.pob.cat, M.pob.ar - M.pob.cat],
-          backgroundColor: ["#D9B978", "rgba(255,255,255,.16)"],
-          borderColor: ["#12324D", "rgba(255,255,255,.06)"],
+          backgroundColor: ["#C2A266", "rgba(255,255,255,.16)"],
+          borderColor: ["#0D2B40", "rgba(255,255,255,.06)"],
           borderWidth: 2,
           hoverOffset: 3
         }]
@@ -392,7 +392,7 @@
 
   /* ---------------- Dispersión densidad / internet ---------------- */
   function dispersionPoints() {
-    return M.provincias
+    return M.dispersion
       .filter(function (row) { return R.S.includeCaba || row.provincia !== "Ciudad Autónoma de Buenos Aires"; })
       .map(function (row) {
         return { x: row.densidad, y: row.internet, label: row.short, provincia: row.provincia };
@@ -490,7 +490,7 @@
 
     [0, 25, 50, 75, 100].forEach(function (tick) {
       var tx = x(tick);
-      svg.push('<line x1="' + tx + '" y1="' + (top - 8) + '" x2="' + tx + '" y2="' + (H - 8) + '" stroke="#EAE4D8" stroke-width="1"></line>');
+      svg.push('<line x1="' + tx + '" y1="' + (top - 8) + '" x2="' + tx + '" y2="' + (H - 8) + '" stroke="#E1E2DE" stroke-width="1"></line>');
       svg.push('<text x="' + tx + '" y="' + (H - 0) + '" class="db-head" text-anchor="middle">' + tick + "%</text>");
     });
 

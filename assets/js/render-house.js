@@ -7,8 +7,8 @@
   var M = window.M;
   var P = R.P;
 
-  var HEALTH_COLORS = ["#0072B2", "#E69F00", "#D55E00"];
-  var EDUCATION_COLORS = ["#12324D", "#1C4867", "#2C6486", "#9A7A3F", "#C9AE79"];
+  var HEALTH_COLORS = ["#1F5A78", "#A9762C", "#9B4A36"];
+  var EDUCATION_COLORS = ["#0D2B40", "#234E66", "#3E7288", "#8B6428", "#B99A63"];
 
   /* ---------------- Cocina: barras apiladas ---------------- */
   function cocinaList() {
@@ -174,7 +174,7 @@
           {
             label: "Varones",
             data: rows.map(function (row) { return -row.varones; }),
-            backgroundColor: "#0072B2",
+            backgroundColor: "#1F4E6B",
             borderWidth: 0,
             barPercentage: 0.9,
             categoryPercentage: 0.9
@@ -182,7 +182,7 @@
           {
             label: "Mujeres",
             data: rows.map(function (row) { return row.mujeres; }),
-            backgroundColor: "#CC79A7",
+            backgroundColor: "#9A6248",
             borderWidth: 0,
             barPercentage: 0.9,
             categoryPercentage: 0.9
@@ -314,13 +314,13 @@
           {
             label: "Mujeres",
             data: [M.share(mujeres.argentina, M.sexoSumAr), M.share(mujeres.catamarca, M.sexoSumCat)],
-            backgroundColor: "#CC79A7",
+            backgroundColor: "#9A6248",
             borderWidth: 0
           },
           {
             label: "Varones",
             data: [M.share(varones.argentina, M.sexoSumAr), M.share(varones.catamarca, M.sexoSumCat)],
-            backgroundColor: "#56B4E9",
+            backgroundColor: "#1F4E6B",
             borderWidth: 0
           }
         ]
@@ -437,7 +437,7 @@
     chart.data.labels = eduLabels(mode);
     chart.data.datasets[0].data = eduValues(mode);
     chart.data.datasets[0].backgroundColor = mode === "perdida"
-      ? ["#D55E00", "#E69F00", "#9A7A3F", "#C9AE79"]
+      ? ["#9B4A36", "#A9762C", "#B99A63", "#D6C9B2"]
       : EDUCATION_COLORS;
     chart.options.plugins.tooltip.callbacks.label = function (ctx) {
       if (mode === "perdida") {
@@ -461,13 +461,13 @@
           {
             label: "Incompleto",
             data: rows.map(function (row) { return -row.pctIncompleto; }),
-            backgroundColor: "#D55E00",
+            backgroundColor: "#9B4A36",
             borderRadius: 3
           },
           {
             label: "Completo",
             data: rows.map(function (row) { return row.pctCompleto; }),
-            backgroundColor: "#0072B2",
+            backgroundColor: "#1F5A78",
             borderRadius: 3
           }
         ]
@@ -651,7 +651,7 @@
     var white = 1.05 / (lum + 0.05);
     var inkLum = 0.015;
     var ink = (lum + 0.05) / (inkLum + 0.05);
-    return white >= ink ? "#FFFFFF" : "#16202A";
+    return white >= ink ? "#FFFFFF" : "#101820";
   }
 
   R.renderHeatmap = function () {
