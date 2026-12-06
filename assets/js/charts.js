@@ -7,15 +7,15 @@
   Chart.defaults.animation = false;
   Chart.defaults.font.family = '"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif';
   Chart.defaults.font.size = 11;
-  Chart.defaults.color = "#2C3842";
-  Chart.defaults.borderColor = "#DDDFDA";
+  Chart.defaults.color = "#33424D";
+  Chart.defaults.borderColor = "#DCE4E8";
   Chart.defaults.plugins.legend.labels.boxWidth = 9;
   Chart.defaults.plugins.legend.labels.boxHeight = 9;
   Chart.defaults.plugins.legend.labels.usePointStyle = true;
   Chart.defaults.plugins.legend.labels.padding = 12;
-  Chart.defaults.plugins.tooltip.backgroundColor = "#0D2B40";
+  Chart.defaults.plugins.tooltip.backgroundColor = "#153A5C";
   Chart.defaults.plugins.tooltip.titleColor = "#FFFFFF";
-  Chart.defaults.plugins.tooltip.bodyColor = "#E8ECEF";
+  Chart.defaults.plugins.tooltip.bodyColor = "#EAF0F3";
   Chart.defaults.plugins.tooltip.padding = 10;
   Chart.defaults.plugins.tooltip.cornerRadius = 8;
   Chart.defaults.plugins.tooltip.displayColors = true;
@@ -45,7 +45,7 @@
 
           ctx.save();
           ctx.font = opts.font || '600 10px "IBM Plex Sans", system-ui, sans-serif';
-          ctx.fillStyle = (callbacks.colorFor && callbacks.colorFor(value, index, di)) || opts.color || "#2C3842";
+          ctx.fillStyle = (callbacks.colorFor && callbacks.colorFor(value, index, di)) || opts.color || "#33424D";
           ctx.textBaseline = "middle";
 
           if (horizontal) {
@@ -84,17 +84,17 @@
 
   function palette() {
     return {
-      brand: "#0D2B40",
-      brandSoft: "rgba(13,43,64,.72)",
-      accent: "#8B6428",
-      accentSoft: "#B99A63",
-      ink: "#101820",
-      muted: "#5A6570",
-      line: "#C8C9C5",
-      positive: "#2C6A4F",
-      negative: "#913B2C",
-      grid: "#E1E2DE",
-      series: ["#1F5A78", "#A9762C", "#3D7051", "#6F5A7B", "#6E93A6", "#9B4A36", "#7B848B"]
+      brand: "#153A5C",
+      brandSoft: "rgba(21,58,92,.72)",
+      accent: "#0F7F87",
+      accentSoft: "#7BC7CC",
+      ink: "#14212B",
+      muted: "#5C6973",
+      line: "#C9D5DD",
+      positive: "#1F7A63",
+      negative: "#C24B3A",
+      grid: "#DEE5EA",
+      series: ["#2F6F9F", "#D46A5A", "#2F8F7A", "#6A6FB0", "#4FA3B8", "#D95F6A", "#7C8892"]
     };
   }
 

@@ -257,12 +257,12 @@
   /* ---------- Cocina ---------- */
   var cocina = rows("cocina");
   var fuels = [
-    { key: "electricidad", label: "Electricidad", color: "#6E93A6" },
-    { key: "red", label: "Gas de red", color: "#1F5A78" },
-    { key: "tubo", label: "Gas en tubo", color: "#3D7051" },
-    { key: "garrafa", label: "Garrafa", color: "#A9762C" },
-    { key: "lena", label: "Leña o carbón", color: "#9B4A36" },
-    { key: "otro", label: "Otro", color: "#7B848B" }
+    { key: "electricidad", label: "Electricidad", color: "#4FA3B8" },
+    { key: "red", label: "Gas de red", color: "#2F6F9F" },
+    { key: "tubo", label: "Gas en tubo", color: "#2F8F7A" },
+    { key: "garrafa", label: "Garrafa", color: "#E07A5F" },
+    { key: "lena", label: "Leña o carbón", color: "#7A6BB0" },
+    { key: "otro", label: "Otro", color: "#7C8892" }
   ];
   var cocinaTotales = {};
   fuels.forEach(function (fuel) {

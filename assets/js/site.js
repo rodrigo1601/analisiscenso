@@ -335,7 +335,7 @@
       var fuelKey = chip.getAttribute("data-fuel");
       var fuel = null;
       M.fuels.forEach(function (item) { if (item.key === fuelKey) fuel = item; });
-      chip.style.setProperty("--dot", fuel ? fuel.color : "#0D2B40");
+      chip.style.setProperty("--dot", fuel ? fuel.color : "#153A5C");
       chip.addEventListener("click", function () {
         var value = chip.getAttribute("data-fuel");
         Array.prototype.forEach.call(chips, function (peer) {

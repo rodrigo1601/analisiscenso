@@ -86,7 +86,7 @@
   R.tooltipBase = {
     backgroundColor: P.brand,
     titleColor: "#fff",
-    bodyColor: "#E8ECEF",
+    bodyColor: "#EAF0F3",
     padding: 10,
     cornerRadius: 8
   };
