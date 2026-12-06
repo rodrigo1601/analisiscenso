@@ -1,0 +1,1598 @@
+{
+  "meta": {
+    "titulo": "Datos del Censo Nacional 2022 (INDEC)",
+    "archivo_origen": "TP 2/datos_censo_2022.md",
+    "generado_desde": "Markdown (sin usar el Excel)",
+    "hojas": 15,
+    "filas_de_datos": 185,
+    "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/"
+  },
+  "hojas": {
+    "inicio": {
+      "hoja": "Inicio",
+      "titulo": "Datos para armar tableros · Censo 2022 (INDEC)",
+      "graficos_sugeridos": "",
+      "fuente": "",
+      "nota": "",
+      "columnas": [
+        "Hoja",
+        "Gráficos del paso 38"
+      ],
+      "filas": [
+        [
+          "1 Totales",
+          "Indicadores (KPI) con contador animado, Velocímetro, Barra de progreso"
+        ],
+        [
+          "2 Provincias",
+          "Gráfico de barras, Barras horizontales, Gráfico de burbujas, Tabla de datos"
+        ],
+        [
+          "3 Cocina",
+          "Gráfico de barras apiladas"
+        ],
+        [
+          "4 Servicios",
+          "Mapa de calor"
+        ],
+        [
+          "5 Catamarca vs pais",
+          "Gráfico de radar"
+        ],
+        [
+          "6 Densidad e internet",
+          "Gráfico de dispersión"
+        ],
+        [
+          "7 Censos 1869-2022",
+          "Gráfico de líneas, Gráfico de área"
+        ],
+        [
+          "8 Mayores de 65",
+          "Gráfico de líneas (dos líneas)"
+        ],
+        [
+          "9 Salud y sexo",
+          "Gráfico de torta, Gráfico de dona, Gráfico de área polar"
+        ],
+        [
+          "10 Educacion",
+          "Gráfico de embudo"
+        ],
+        [
+          "11 Nivel educativo",
+          "Gráfico de barras apiladas, Tabla de datos"
+        ],
+        [
+          "12 Edades",
+          "Barras horizontales (pirámide de población)"
+        ],
+        [
+          "13 Deptos Catamarca",
+          "Gráfico de barras, Barras horizontales, Tabla de datos"
+        ]
+      ]
+    },
+    "totales": {
+      "hoja": "1 Totales",
+      "titulo": "Números clave: Argentina y Catamarca. Año 2022",
+      "graficos_sugeridos": "Indicadores (KPI) con contador animado, Velocímetro, Barra de progreso",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "Los porcentajes están calculados sobre el total de hogares.",
+      "columnas": [
+        "Indicador",
+        "Argentina",
+        "Catamarca"
+      ],
+      "filas": [
+        [
+          "Población total",
+          45892285,
+          429562
+        ],
+        [
+          "Hogares",
+          15932302,
+          135153
+        ],
+        [
+          "Viviendas particulares ocupadas",
+          15699016,
+          131978
+        ],
+        [
+          "Superficie (km²)",
+          3669710.7,
+          101486.1
+        ],
+        [
+          "Densidad (habitantes por km²)",
+          12.5,
+          4.2
+        ],
+        [
+          "Edad mediana (años)",
+          32,
+          31
+        ],
+        [
+          "Hogares con internet en la vivienda (%)",
+          76.5,
+          63.7
+        ],
+        [
+          "Hogares con computadora o tablet (%)",
+          57.2,
+          48.1
+        ],
+        [
+          "Hogares con agua de red (%)",
+          85,
+          93.8
+        ],
+        [
+          "Hogares con cloaca (%)",
+          61.3,
+          51.6
+        ]
+      ]
+    },
+    "provincias": {
+      "hoja": "2 Provincias",
+      "titulo": "Población, superficie y densidad por provincia. Años 2010 y 2022",
+      "graficos_sugeridos": "Gráfico de barras, Barras horizontales, Gráfico de burbujas, Tabla de datos",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "Burbujas: superficie en el eje X, densidad en el eje Y y el tamaño de la burbuja según la población.",
+      "columnas": [
+        "Provincia",
+        "Población 2010",
+        "Población 2022",
+        "Crecimiento 2010-2022 (%)",
+        "Mujeres 2022",
+        "Varones 2022",
+        "Superficie (km²)",
+        "Densidad 2022 (hab/km²)"
+      ],
+      "filas": [
+        [
+          "Ciudad Autónoma de Buenos Aires",
+          2890151,
+          3121707,
+          8,
+          1681834,
+          1439873,
+          205.9,
+          15161.3
+        ],
+        [
+          "Buenos Aires",
+          15625084,
+          17523996,
+          12.2,
+          9053427,
+          8470569,
+          305907.4,
+          57.3
+        ],
+        [
+          "Catamarca",
+          367828,
+          429562,
+          16.8,
+          219098,
+          210464,
+          101486.1,
+          4.2
+        ],
+        [
+          "Chaco",
+          1055259,
+          1129606,
+          7,
+          581951,
+          547655,
+          99763.3,
+          11.3
+        ],
+        [
+          "Chubut",
+          509108,
+          592621,
+          16.4,
+          301209,
+          291412,
+          224302.3,
+          2.6
+        ],
+        [
+          "Córdoba",
+          3308876,
+          3840905,
+          16.1,
+          1984510,
+          1856395,
+          164707.8,
+          23.3
+        ],
+        [
+          "Corrientes",
+          992595,
+          1212696,
+          22.2,
+          623687,
+          589009,
+          89123.3,
+          13.6
+        ],
+        [
+          "Entre Ríos",
+          1235994,
+          1425578,
+          15.3,
+          732031,
+          693547,
+          78383.7,
+          18.2
+        ],
+        [
+          "Formosa",
+          530162,
+          607419,
+          14.6,
+          310609,
+          296810,
+          75488.3,
+          8
+        ],
+        [
+          "Jujuy",
+          673307,
+          811611,
+          20.5,
+          418021,
+          393590,
+          53244.2,
+          15.2
+        ],
+        [
+          "La Pampa",
+          318951,
+          361859,
+          13.5,
+          184001,
+          177858,
+          143492.5,
+          2.5
+        ],
+        [
+          "La Rioja",
+          333642,
+          383865,
+          15.1,
+          196517,
+          187348,
+          91493.7,
+          4.2
+        ],
+        [
+          "Mendoza",
+          1738929,
+          2043540,
+          17.5,
+          1053962,
+          989578,
+          149069.2,
+          13.7
+        ],
+        [
+          "Misiones",
+          1101593,
+          1278873,
+          16.1,
+          652797,
+          626076,
+          29911.4,
+          42.8
+        ],
+        [
+          "Neuquén",
+          551266,
+          710814,
+          28.9,
+          361726,
+          349088,
+          94422,
+          7.5
+        ],
+        [
+          "Río Negro",
+          638645,
+          750768,
+          17.6,
+          383911,
+          366857,
+          202168.6,
+          3.7
+        ],
+        [
+          "Salta",
+          1214441,
+          1441351,
+          18.7,
+          738512,
+          702839,
+          155340.5,
+          9.3
+        ],
+        [
+          "San Juan",
+          681055,
+          822853,
+          20.8,
+          421652,
+          401201,
+          88296.2,
+          9.3
+        ],
+        [
+          "San Luis",
+          432310,
+          542069,
+          25.4,
+          276742,
+          265327,
+          75347.1,
+          7.2
+        ],
+        [
+          "Santa Cruz",
+          273964,
+          337226,
+          23.1,
+          170093,
+          167133,
+          244457.5,
+          1.4
+        ],
+        [
+          "Santa Fe",
+          3194537,
+          3544908,
+          11,
+          1834649,
+          1710259,
+          133249.1,
+          26.6
+        ],
+        [
+          "Santiago del Estero",
+          874006,
+          1060906,
+          21.4,
+          539363,
+          521543,
+          136934.3,
+          7.7
+        ],
+        [
+          "Tierra del Fuego",
+          127205,
+          185732,
+          46,
+          93392,
+          92340,
+          910324.4,
+          0.2
+        ],
+        [
+          "Tucumán",
+          1448188,
+          1731820,
+          19.6,
+          891800,
+          840020,
+          22592.1,
+          76.7
+        ]
+      ]
+    },
+    "cocina": {
+      "hoja": "3 Cocina",
+      "titulo": "Hogares por combustible que usan principalmente para cocinar, por provincia. Año 2022",
+      "graficos_sugeridos": "Gráfico de barras apiladas",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "",
+      "columnas": [
+        "Provincia",
+        "Electricidad",
+        "Gas de red",
+        "Gas en tubo o a granel",
+        "Gas en garrafa",
+        "Leña o carbón",
+        "Otro",
+        "Total de hogares"
+      ],
+      "filas": [
+        [
+          "Ciudad Autónoma de Buenos Aires",
+          208200,
+          1104645,
+          6843,
+          83423,
+          1781,
+          1843,
+          1406735
+        ],
+        [
+          "Buenos Aires",
+          274347,
+          3622340,
+          120615,
+          2013878,
+          14415,
+          5955,
+          6051550
+        ],
+        [
+          "Catamarca",
+          3717,
+          20681,
+          4574,
+          101417,
+          4569,
+          195,
+          135153
+        ],
+        [
+          "Chaco",
+          11513,
+          5487,
+          21316,
+          317713,
+          18182,
+          276,
+          374487
+        ],
+        [
+          "Chubut",
+          4365,
+          185626,
+          2513,
+          20060,
+          2614,
+          79,
+          215257
+        ],
+        [
+          "Córdoba",
+          40637,
+          710758,
+          62296,
+          574750,
+          4775,
+          1184,
+          1394400
+        ],
+        [
+          "Corrientes",
+          12072,
+          5006,
+          19773,
+          323898,
+          18044,
+          336,
+          379129
+        ],
+        [
+          "Entre Ríos",
+          7929,
+          154407,
+          18085,
+          315765,
+          4145,
+          329,
+          500660
+        ],
+        [
+          "Formosa",
+          4275,
+          1812,
+          11146,
+          162624,
+          18139,
+          210,
+          198206
+        ],
+        [
+          "Jujuy",
+          5607,
+          86104,
+          2403,
+          140389,
+          10726,
+          477,
+          245706
+        ],
+        [
+          "La Pampa",
+          2452,
+          126650,
+          1837,
+          10380,
+          225,
+          29,
+          141573
+        ],
+        [
+          "La Rioja",
+          7502,
+          14036,
+          4712,
+          97989,
+          1897,
+          120,
+          126256
+        ],
+        [
+          "Mendoza",
+          23799,
+          415860,
+          12283,
+          195560,
+          3776,
+          906,
+          652184
+        ],
+        [
+          "Misiones",
+          11282,
+          11119,
+          8443,
+          355550,
+          39025,
+          248,
+          425667
+        ],
+        [
+          "Neuquén",
+          5743,
+          217340,
+          2588,
+          29610,
+          1989,
+          111,
+          257381
+        ],
+        [
+          "Río Negro",
+          5557,
+          230945,
+          4168,
+          35603,
+          2526,
+          136,
+          278935
+        ],
+        [
+          "Salta",
+          12849,
+          191893,
+          4121,
+          178454,
+          30326,
+          787,
+          418430
+        ],
+        [
+          "San Juan",
+          12249,
+          124754,
+          5524,
+          102481,
+          1889,
+          197,
+          247094
+        ],
+        [
+          "San Luis",
+          7682,
+          94879,
+          5035,
+          76220,
+          1567,
+          166,
+          185549
+        ],
+        [
+          "Santa Cruz",
+          2506,
+          110926,
+          1696,
+          3623,
+          400,
+          111,
+          119262
+        ],
+        [
+          "Santa Fe",
+          34818,
+          619291,
+          47705,
+          582249,
+          4609,
+          1295,
+          1289967
+        ],
+        [
+          "Santiago del Estero",
+          5786,
+          74372,
+          3955,
+          206349,
+          26303,
+          227,
+          316992
+        ],
+        [
+          "Tierra del Fuego",
+          2754,
+          54532,
+          5025,
+          3591,
+          194,
+          91,
+          66187
+        ],
+        [
+          "Tucumán",
+          11296,
+          206728,
+          6013,
+          272060,
+          8578,
+          867,
+          505542
+        ]
+      ]
+    },
+    "servicios": {
+      "hoja": "4 Servicios",
+      "titulo": "Porcentaje de hogares con cada servicio, por provincia. Año 2022",
+      "graficos_sugeridos": "Mapa de calor",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "Porcentajes sobre el total de hogares de cada provincia.",
+      "columnas": [
+        "Provincia",
+        "Agua de red (%)",
+        "Cloaca (%)",
+        "Gas de red para cocinar (%)",
+        "Internet en la vivienda (%)",
+        "Computadora o tablet (%)"
+      ],
+      "filas": [
+        [
+          "Ciudad Autónoma de Buenos Aires",
+          98,
+          98.8,
+          78.5,
+          90,
+          80
+        ],
+        [
+          "Buenos Aires",
+          76.3,
+          59.4,
+          59.9,
+          81.4,
+          58
+        ],
+        [
+          "Catamarca",
+          93.8,
+          51.6,
+          15.3,
+          63.7,
+          48.1
+        ],
+        [
+          "Chaco",
+          76.6,
+          32.4,
+          1.5,
+          62,
+          44.4
+        ],
+        [
+          "Chubut",
+          96.2,
+          81.2,
+          86.2,
+          78.6,
+          62.9
+        ],
+        [
+          "Córdoba",
+          93.8,
+          45,
+          51,
+          77.8,
+          58.2
+        ],
+        [
+          "Corrientes",
+          88.5,
+          60.6,
+          1.3,
+          56.8,
+          44.3
+        ],
+        [
+          "Entre Ríos",
+          91.1,
+          78.3,
+          30.8,
+          74,
+          54.4
+        ],
+        [
+          "Formosa",
+          77.8,
+          41.4,
+          0.9,
+          56.4,
+          37.2
+        ],
+        [
+          "Jujuy",
+          95.7,
+          66.5,
+          35,
+          66.7,
+          46
+        ],
+        [
+          "La Pampa",
+          84.8,
+          67.4,
+          89.5,
+          85.6,
+          62.5
+        ],
+        [
+          "La Rioja",
+          93.3,
+          59.1,
+          11.1,
+          75,
+          55.6
+        ],
+        [
+          "Mendoza",
+          92.6,
+          66.9,
+          63.8,
+          75,
+          53.4
+        ],
+        [
+          "Misiones",
+          79.7,
+          25.4,
+          2.6,
+          61.4,
+          41.7
+        ],
+        [
+          "Neuquén",
+          92.9,
+          75.6,
+          84.4,
+          77.1,
+          62.2
+        ],
+        [
+          "Río Negro",
+          92.3,
+          67.3,
+          82.8,
+          75.1,
+          60.3
+        ],
+        [
+          "Salta",
+          91.2,
+          69.3,
+          45.9,
+          62.7,
+          46.9
+        ],
+        [
+          "San Juan",
+          94.5,
+          48,
+          50.5,
+          63.6,
+          48.1
+        ],
+        [
+          "San Luis",
+          93.2,
+          73.7,
+          51.1,
+          78.2,
+          56.6
+        ],
+        [
+          "Santa Cruz",
+          89.7,
+          79.8,
+          93,
+          85.2,
+          66.6
+        ],
+        [
+          "Santa Fe",
+          85.2,
+          59.5,
+          48,
+          76.8,
+          58
+        ],
+        [
+          "Santiago del Estero",
+          79.2,
+          26.9,
+          23.5,
+          46.7,
+          37.4
+        ],
+        [
+          "Tierra del Fuego",
+          93.5,
+          90.3,
+          82.4,
+          82.6,
+          71.9
+        ],
+        [
+          "Tucumán",
+          90.3,
+          52.7,
+          40.9,
+          64.2,
+          46.8
+        ]
+      ]
+    },
+    "catamarca-vs-pais": {
+      "hoja": "5 Catamarca vs pais",
+      "titulo": "Catamarca comparada con el total del país. Año 2022",
+      "graficos_sugeridos": "Gráfico de radar",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "",
+      "columnas": [
+        "Indicador (% de hogares, salvo salud)",
+        "Argentina",
+        "Catamarca"
+      ],
+      "filas": [
+        [
+          "Agua de red",
+          85,
+          93.8
+        ],
+        [
+          "Cloaca",
+          61.3,
+          51.6
+        ],
+        [
+          "Gas de red para cocinar",
+          52.7,
+          15.3
+        ],
+        [
+          "Internet en la vivienda",
+          76.5,
+          63.7
+        ],
+        [
+          "Computadora o tablet",
+          57.2,
+          48.1
+        ],
+        [
+          "Obra social o prepaga (% de personas)",
+          60.9,
+          56.5
+        ]
+      ]
+    },
+    "densidad-e-internet": {
+      "hoja": "6 Densidad e internet",
+      "titulo": "Densidad de población y hogares con internet, por provincia. Año 2022",
+      "graficos_sugeridos": "Gráfico de dispersión",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "Cada punto es una provincia. La Ciudad de Buenos Aires tiene una densidad muy alta: conviene probar el gráfico con y sin ella.",
+      "columnas": [
+        "Provincia",
+        "Densidad (hab/km²)",
+        "Hogares con internet (%)"
+      ],
+      "filas": [
+        [
+          "Ciudad Autónoma de Buenos Aires",
+          15161.3,
+          90
+        ],
+        [
+          "Buenos Aires",
+          57.3,
+          81.4
+        ],
+        [
+          "Catamarca",
+          4.2,
+          63.7
+        ],
+        [
+          "Chaco",
+          11.3,
+          62
+        ],
+        [
+          "Chubut",
+          2.6,
+          78.6
+        ],
+        [
+          "Córdoba",
+          23.3,
+          77.8
+        ],
+        [
+          "Corrientes",
+          13.6,
+          56.8
+        ],
+        [
+          "Entre Ríos",
+          18.2,
+          74
+        ],
+        [
+          "Formosa",
+          8,
+          56.4
+        ],
+        [
+          "Jujuy",
+          15.2,
+          66.7
+        ],
+        [
+          "La Pampa",
+          2.5,
+          85.6
+        ],
+        [
+          "La Rioja",
+          4.2,
+          75
+        ],
+        [
+          "Mendoza",
+          13.7,
+          75
+        ],
+        [
+          "Misiones",
+          42.8,
+          61.4
+        ],
+        [
+          "Neuquén",
+          7.5,
+          77.1
+        ],
+        [
+          "Río Negro",
+          3.7,
+          75.1
+        ],
+        [
+          "Salta",
+          9.3,
+          62.7
+        ],
+        [
+          "San Juan",
+          9.3,
+          63.6
+        ],
+        [
+          "San Luis",
+          7.2,
+          78.2
+        ],
+        [
+          "Santa Cruz",
+          1.4,
+          85.2
+        ],
+        [
+          "Santa Fe",
+          26.6,
+          76.8
+        ],
+        [
+          "Santiago del Estero",
+          7.7,
+          46.7
+        ],
+        [
+          "Tierra del Fuego",
+          0.2,
+          82.6
+        ],
+        [
+          "Tucumán",
+          76.7,
+          64.2
+        ]
+      ]
+    },
+    "censos": {
+      "hoja": "7 Censos 1869-2022",
+      "titulo": "Población total del país en cada censo nacional. 1869 a 2022",
+      "graficos_sugeridos": "Gráfico de líneas, Gráfico de área",
+      "fuente": "INDEC, Censos Nacionales de Población, publicado por la DGEC de Entre Ríos. https://www.entrerios.gov.ar/dgec/censos-historicos/",
+      "nota": "",
+      "columnas": [
+        "Año del censo",
+        "Población total"
+      ],
+      "filas": [
+        [
+          1869,
+          1830214
+        ],
+        [
+          1895,
+          4044911
+        ],
+        [
+          1914,
+          7903662
+        ],
+        [
+          1947,
+          15893827
+        ],
+        [
+          1960,
+          20013793
+        ],
+        [
+          1970,
+          23364431
+        ],
+        [
+          1980,
+          27949480
+        ],
+        [
+          1991,
+          32615528
+        ],
+        [
+          2001,
+          36260130
+        ],
+        [
+          2010,
+          40117096
+        ],
+        [
+          2022,
+          45892285
+        ]
+      ]
+    },
+    "mayores-de-65": {
+      "hoja": "8 Mayores de 65",
+      "titulo": "Porcentaje de población de 65 años y más. Censos 1970 a 2022",
+      "graficos_sugeridos": "Gráfico de líneas (dos líneas)",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "",
+      "columnas": [
+        "Año del censo",
+        "Argentina (%)",
+        "Catamarca (%)"
+      ],
+      "filas": [
+        [
+          1970,
+          7,
+          6.5
+        ],
+        [
+          1980,
+          8.2,
+          6.9
+        ],
+        [
+          1991,
+          8.9,
+          6.8
+        ],
+        [
+          2001,
+          9.9,
+          7.2
+        ],
+        [
+          2010,
+          10.2,
+          7.9
+        ],
+        [
+          2022,
+          11.8,
+          10.1
+        ]
+      ]
+    },
+    "salud-y-sexo": {
+      "hoja": "9 Salud y sexo",
+      "titulo": "Población por tipo de cobertura de salud y por sexo. Año 2022",
+      "graficos_sugeridos": "Gráfico de torta, Gráfico de dona, Gráfico de área polar",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "Cobertura de salud: población en viviendas particulares. Sexo: población total. Cada grupo (salud, sexo) es un gráfico distinto.",
+      "columnas": [
+        "Categoría",
+        "Argentina",
+        "Catamarca"
+      ],
+      "filas": [
+        [
+          "Cobertura de salud: obra social o prepaga (incluye PAMI)",
+          27787124,
+          241714
+        ],
+        [
+          "Cobertura de salud: programas o planes estatales",
+          1514231,
+          11996
+        ],
+        [
+          "Cobertura de salud: no tiene",
+          16317432,
+          173915
+        ],
+        [
+          "Sexo registrado al nacer: mujeres",
+          23705494,
+          219098
+        ],
+        [
+          "Sexo registrado al nacer: varones",
+          22186791,
+          210464
+        ]
+      ]
+    },
+    "educacion": {
+      "hoja": "10 Educacion",
+      "titulo": "Hasta dónde llegó en la escuela la población de 5 años y más que ya no asiste. Total del país. Año 2022",
+      "graficos_sugeridos": "Gráfico de embudo",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "Calculado con el cuadro 3 de Educación: cada etapa suma a quienes terminaron ese nivel y a quienes llegaron a uno más alto.",
+      "columnas": [
+        "Etapa",
+        "Personas"
+      ],
+      "filas": [
+        [
+          "Asistió a la escuela (y ya no asiste)",
+          27589623
+        ],
+        [
+          "Terminó el primario o más",
+          25099512
+        ],
+        [
+          "Terminó el secundario o más",
+          14890498
+        ],
+        [
+          "Terminó terciario o universitario, o más",
+          5391111
+        ],
+        [
+          "Terminó un posgrado",
+          588234
+        ]
+      ]
+    },
+    "nivel-educativo": {
+      "hoja": "11 Nivel educativo",
+      "titulo": "Máximo nivel educativo alcanzado, completo e incompleto. Total del país. Año 2022",
+      "graficos_sugeridos": "Gráfico de barras apiladas, Tabla de datos",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "",
+      "columnas": [
+        "Nivel",
+        "Total",
+        "Incompleto",
+        "Completo"
+      ],
+      "filas": [
+        [
+          "Sin instrucción",
+          144561,
+          null,
+          null
+        ],
+        [
+          "Primario",
+          7448294,
+          2007408,
+          5440886
+        ],
+        [
+          "EGB",
+          213491,
+          88235,
+          125256
+        ],
+        [
+          "Secundario",
+          11549771,
+          4528609,
+          7021162
+        ],
+        [
+          "Polimodal",
+          416225,
+          114263,
+          301962
+        ],
+        [
+          "Terciario no universitario",
+          3402974,
+          847404,
+          2555570
+        ],
+        [
+          "Universitario de grado",
+          3499476,
+          1328859,
+          2170617
+        ],
+        [
+          "Posgrado",
+          664924,
+          76690,
+          588234
+        ],
+        [
+          "Ignorado",
+          249907,
+          null,
+          null
+        ]
+      ]
+    },
+    "edades": {
+      "hoja": "12 Edades",
+      "titulo": "Población por grupo de edad y sexo registrado al nacer. Total del país. Año 2022",
+      "graficos_sugeridos": "Barras horizontales (pirámide de población)",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "",
+      "columnas": [
+        "Edad",
+        "Mujeres",
+        "Varones"
+      ],
+      "filas": [
+        [
+          "0-4",
+          1404211,
+          1442339
+        ],
+        [
+          "5-9",
+          1773600,
+          1825647
+        ],
+        [
+          "10-14",
+          1788414,
+          1845146
+        ],
+        [
+          "15-19",
+          1768387,
+          1800681
+        ],
+        [
+          "20-24",
+          1779791,
+          1757472
+        ],
+        [
+          "25-29",
+          1824075,
+          1755496
+        ],
+        [
+          "30-34",
+          1787492,
+          1706782
+        ],
+        [
+          "35-39",
+          1692147,
+          1616211
+        ],
+        [
+          "40-44",
+          1713874,
+          1617796
+        ],
+        [
+          "45-49",
+          1488369,
+          1386629
+        ],
+        [
+          "50-54",
+          1281024,
+          1177301
+        ],
+        [
+          "55-59",
+          1158048,
+          1044857
+        ],
+        [
+          "60-64",
+          1057693,
+          929041
+        ],
+        [
+          "65-69",
+          946014,
+          796143
+        ],
+        [
+          "70-74",
+          799212,
+          627993
+        ],
+        [
+          "75-79",
+          611035,
+          424945
+        ],
+        [
+          "80-84",
+          416290,
+          246155
+        ],
+        [
+          "85-89",
+          251111,
+          120259
+        ],
+        [
+          "90-94",
+          123092,
+          47507
+        ],
+        [
+          "95-99",
+          35500,
+          12508
+        ],
+        [
+          "100 y más",
+          4884,
+          1409
+        ]
+      ]
+    },
+    "departamentos": {
+      "hoja": "13 Deptos Catamarca",
+      "titulo": "Población por departamento de Catamarca. Años 2010 y 2022",
+      "graficos_sugeridos": "Gráfico de barras, Barras horizontales, Tabla de datos",
+      "fuente": "INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos. https://censo.gob.ar/index.php/datos_definitivos/",
+      "nota": "",
+      "columnas": [
+        "Departamento",
+        "Población 2010",
+        "Población 2022",
+        "Variación absoluta",
+        "Variación (%)"
+      ],
+      "filas": [
+        [
+          "Ambato",
+          4463,
+          5129,
+          666,
+          14.9
+        ],
+        [
+          "Ancasti",
+          2917,
+          3302,
+          385,
+          13.2
+        ],
+        [
+          "Andalgalá",
+          18132,
+          19678,
+          1546,
+          8.5
+        ],
+        [
+          "Antofagasta de la Sierra",
+          1436,
+          2022,
+          586,
+          40.8
+        ],
+        [
+          "Belén",
+          27843,
+          30569,
+          2726,
+          9.8
+        ],
+        [
+          "Capayán",
+          16085,
+          19885,
+          3800,
+          23.6
+        ],
+        [
+          "Capital",
+          159703,
+          186947,
+          27244,
+          17.1
+        ],
+        [
+          "El Alto",
+          3570,
+          4375,
+          805,
+          22.5
+        ],
+        [
+          "Fray Mamerto Esquiú",
+          11896,
+          14625,
+          2729,
+          22.9
+        ],
+        [
+          "La Paz",
+          22638,
+          26370,
+          3732,
+          16.5
+        ],
+        [
+          "Paclín",
+          4185,
+          4725,
+          540,
+          12.9
+        ],
+        [
+          "Pomán",
+          10776,
+          12260,
+          1484,
+          13.8
+        ],
+        [
+          "Santa María",
+          22548,
+          26929,
+          4381,
+          19.4
+        ],
+        [
+          "Santa Rosa",
+          12034,
+          13322,
+          1288,
+          10.7
+        ],
+        [
+          "Tinogasta",
+          22360,
+          25395,
+          3035,
+          13.6
+        ],
+        [
+          "Valle Viejo",
+          27242,
+          34029,
+          6787,
+          24.9
+        ]
+      ]
+    },
+    "controles": {
+      "hoja": "Controles de consistencia",
+      "titulo": "",
+      "graficos_sugeridos": "",
+      "fuente": "",
+      "nota": "",
+      "columnas": [
+        "Control",
+        "Calculado",
+        "Esperado",
+        "Estado"
+      ],
+      "filas": [
+        [
+          "Suma de población 2022 de las 24 jurisdicciones",
+          45892285,
+          45892285,
+          "OK"
+        ],
+        [
+          "Suma de mujeres 2022 (provincias)",
+          23705494,
+          23705494,
+          "OK"
+        ],
+        [
+          "Suma de varones 2022 (provincias)",
+          22186791,
+          22186791,
+          "OK"
+        ],
+        [
+          "Suma de hogares por provincia (hoja Cocina)",
+          15932302,
+          15932302,
+          "OK"
+        ],
+        [
+          "Catamarca: suma de combustibles = total de hogares",
+          135153,
+          135153,
+          "OK"
+        ],
+        [
+          "Suma de mujeres por grupo de edad",
+          23704263,
+          23705494,
+          "Diferencia -1231 (propia de la fuente)"
+        ],
+        [
+          "Suma de varones por grupo de edad",
+          22182317,
+          22186791,
+          "Diferencia -4474 (propia de la fuente)"
+        ],
+        [
+          "Cobertura de salud: suma de las 3 categorías (Argentina)",
+          45618787,
+          45892285,
+          "Diferencia -273498 (propia de la fuente)"
+        ]
+      ]
+    }
+  }
+}

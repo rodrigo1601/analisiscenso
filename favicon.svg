@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="13" fill="#12324D"/>
+  <rect x="13" y="34" width="7" height="16" rx="1.5" fill="#9A7A3F"/>
+  <rect x="24" y="26" width="7" height="24" rx="1.5" fill="#C9AE79"/>
+  <rect x="35" y="18" width="7" height="32" rx="1.5" fill="#E4D3AA"/>
+  <rect x="46" y="29" width="7" height="21" rx="1.5" fill="#9A7A3F"/>
+  <text x="32" y="15" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#F7F5F0">C22</text>
+</svg>

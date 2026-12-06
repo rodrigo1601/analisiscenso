@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Censo 2022 · Argentina en datos</title>
+  <meta name="description" content="Informe interactivo del Censo 2022: población, hogares, educación y el lugar de Catamarca en la Argentina. Datos definitivos del INDEC.">
+  <meta name="theme-color" content="#12324D">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#inicio" aria-label="Censo 2022, Argentina en datos. Ir al inicio">
+      <span class="brand-mark" aria-hidden="true">C22</span>
+      <span class="brand-text">
+        <strong>Censo 2022</strong>
+        <span>Argentina en datos</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      Menú
+    </button>
+
+    <nav class="nav" id="nav-principal" aria-label="Capítulos">
+      <a href="#pais">País</a>
+      <a href="#historia">Historia</a>
+      <a href="#territorio">Territorio</a>
+      <a href="#hogares">Hogares</a>
+      <a href="#personas">Personas</a>
+      <a href="#catamarca">Catamarca</a>
+      <a href="#metodologia">Metodología</a>
+      <button class="btn-print" type="button" id="btn-print">Imprimir</button>
+    </nav>
+  </div>
+  <div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
+</header>
+
+<main id="contenido">
+
+  <!-- ============ PORTADA ============ -->
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="kicker">Censo Nacional de Población, Hogares y Viviendas 2022</p>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">La Argentina del Censo&nbsp;2022, en datos</h1>
+          <p class="lead">Cuántos somos, cómo vivimos y qué lugar ocupa Catamarca. Un recorrido por los resultados definitivos del INDEC, con las cifras verificadas y las fuentes a la vista.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#pais">Explorar los datos</a>
+            <a class="btn-link" href="#metodologia">Metodología y fuentes</a>
+          </div>
+          <ul class="hero-meta" aria-label="Alcance del informe">
+            <li><strong>24</strong> jurisdicciones</li>
+            <li><strong>16</strong> departamentos de Catamarca</li>
+            <li><strong>153</strong> años de censos</li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel" aria-label="Catamarca en el país">
+          <div class="hero-panel-head">
+            <p class="eyebrow">Catamarca en el país</p>
+            <p class="hero-panel-value"><span data-metric="partPob">0,94</span> %</p>
+            <p class="hero-panel-note">de la población total vive en la provincia</p>
+          </div>
+          <div class="hero-chart">
+            <canvas id="chart-participacion" role="img" aria-label="Anillo que muestra que Catamarca concentra el 0,94 por ciento de la población del país."></canvas>
+            <span class="donut-center" aria-hidden="true">0,94 %</span>
+          </div>
+          <ul class="hero-facts">
+            <li><span>Población</span><strong><span data-metric="pobCat">429.562</span></strong></li>
+            <li><span>Hogares</span><strong><span data-metric="hogCat">135.153</span></strong></li>
+            <li><span>Personas por hogar</span><strong><span data-metric="pphCat">3,18</span></strong></li>
+            <li><span>Hogares con internet</span><strong><span data-metric="internetCat">63,7</span> %</strong></li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="kpi-grid" aria-label="Cuatro cifras clave del país">
+        <article class="kpi">
+          <p class="kpi-label">Población total</p>
+          <p class="kpi-value" data-count="45892285">45.892.285</p>
+          <p class="kpi-note">habitantes en todo el país</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi-label">Hogares</p>
+          <p class="kpi-value" data-count="15932302">15.932.302</p>
+          <p class="kpi-note"><span data-metric="pph">2,88</span> personas por hogar</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi-label">65 años y más</p>
+          <p class="kpi-value" data-count="11.9" data-decimals="1" data-suffix=" %">11,9 %</p>
+          <p class="kpi-note">en 1970 era el 7 % de la población</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi-label">Garrafa en Catamarca</p>
+          <p class="kpi-value" data-count="75.04" data-decimals="2" data-suffix=" %">75,04 %</p>
+          <p class="kpi-note">de los hogares cocina con garrafa</p>
+        </article>
+      </div>
+
+      <nav class="chapter-index" aria-label="Índice de capítulos">
+        <a href="#pais"><span>01</span> El país en números</a>
+        <a href="#historia"><span>02</span> Argentina en el tiempo</a>
+        <a href="#territorio"><span>03</span> Territorio y provincias</a>
+        <a href="#hogares"><span>04</span> Hogares y energía</a>
+        <a href="#personas"><span>05</span> Personas</a>
+        <a href="#catamarca"><span>06</span> Catamarca en foco</a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============ 01 PAIS ============ -->
+  <section class="chapter" id="pais" aria-labelledby="pais-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <p class="chapter-num">01</p>
+        <h2 id="pais-title">El país en números</h2>
+        <p class="chapter-lead">Diez indicadores para dimensionar la Argentina y ubicar a Catamarca. Las cifras absolutas y los porcentajes no se pueden dibujar en un mismo eje: acá se leen en tabla y las diferencias, en puntos porcentuales.</p>
+      </header>
+
+      <div class="stat-strip" aria-label="Síntesis provincial">
+        <div><span class="stat-value"><span data-metric="densidadRel">34</span> %</span><span class="stat-label">de la densidad nacional</span></div>
+        <div><span class="stat-value"><span data-metric="internetGap">−12,8</span> pp</span><span class="stat-label">de internet frente al país</span></div>
+        <div><span class="stat-value"><span data-metric="aguaGap">+8,8</span> pp</span><span class="stat-label">de agua de red a favor</span></div>
+        <div><span class="stat-value"><span data-metric="edadMediana">31</span> años</span><span class="stat-label">de edad mediana provincial</span></div>
+      </div>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>Dónde gana Catamarca</h3>
+            <p class="card-sub">Brecha de la provincia frente al total del país, en puntos porcentuales.</p>
+          </div>
+        </header>
+        <div class="chart-box h-md">
+          <canvas id="chart-brechas" role="img" aria-label="Barras divergentes con las brechas de Catamarca frente al país: agua de red +8,8 puntos; cloaca −9,7; gas de red −37,4; internet −12,8; computadora −9,1; obra social −4,4."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. Los cinco primeros indicadores son porcentajes de hogares; obra social es porcentaje de personas. Una barra a la derecha indica que Catamarca está por encima del país.</p>
+        <p class="insight"><strong>Lectura:</strong> el agua de red es el único indicador en el que la provincia supera al país. La mayor distancia está en el gas de red: <span data-metric="gasGap">−37,4</span> pp, explicada por el peso de la garrafa.</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-totales">Ver tabla</button>
+          <div class="table-panel" id="tabla-totales" hidden></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 02 HISTORIA ============ -->
+  <section class="chapter" id="historia" aria-labelledby="historia-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <p class="chapter-num">02</p>
+        <h2 id="historia-title">Argentina en el tiempo</h2>
+        <p class="chapter-lead">De 1,8 millones de habitantes en 1869 a 45,9 millones en 2022. La población creció 25 veces, pero el ritmo se desaceleró: hoy el país duplicaría su población en poco más de 60 años.</p>
+      </header>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>La población en cada censo</h3>
+            <p class="card-sub">Once censos nacionales, con intervalos irregulares entre 1869 y 2022.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="Métrica del gráfico de censos" data-toggle="censos-metric">
+            <button type="button" data-value="total" aria-pressed="true">Población</button>
+            <button type="button" data-value="indice" aria-pressed="false">Índice 1869 = 100</button>
+          </div>
+        </header>
+        <div class="chart-box h-md">
+          <canvas id="chart-censos" role="img" aria-label="Línea de la población argentina en cada censo, desde 1.830.214 habitantes en 1869 hasta 45.892.285 en 2022."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censos Nacionales 1869–2022. La serie histórica es una compilación de la Dirección General de Estadística y Censos de Entre Ríos.</p>
+        <p class="insight"><strong>Lectura:</strong> entre 1869 y 2022 la población se multiplicó por <span data-metric="censosVeces">25,07</span>. En el último período intercensal creció <span data-metric="crecNacional">14,4</span> %, a un ritmo anual de <span data-metric="cagrReciente">1,13</span> %.</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-censos">Ver tabla</button>
+          <div class="table-panel" id="tabla-censos" hidden></div>
+        </div>
+      </article>
+
+      <div class="grid-2">
+        <article class="card">
+          <header class="card-head">
+            <div>
+              <h3>El envejecimiento de la población</h3>
+              <p class="card-sub">Porcentaje de población de 65 años y más, Argentina y Catamarca.</p>
+            </div>
+          </header>
+          <div class="chart-box h-sm">
+            <canvas id="chart-65" role="img" aria-label="Dos líneas con el porcentaje de población de 65 años y más: Argentina pasa de 7 por ciento en 1970 a 11,8 en 2022; Catamarca, de 6,5 a 10,1."></canvas>
+          </div>
+          <p class="chart-note">Fuente: INDEC, Censos 1970–2022. La serie histórica registra 11,8 % en 2022; calculado desde los grupos de edad del mismo censo, el valor es 11,91 %.</p>
+          <p class="insight"><strong>Lectura:</strong> Argentina envejeció <span data-metric="g65Delta">4,8</span> pp y Catamarca <span data-metric="g65DeltaCat">3,6</span> pp. La brecha se ubicó en <span data-metric="g65Gap">−1,7</span> pp en 2022.</p>
+        </article>
+
+        <article class="card">
+          <header class="card-head">
+            <div>
+              <h3>La brecha se acorta</h3>
+              <p class="card-sub">Diferencia Catamarca − Argentina, en puntos porcentuales.</p>
+            </div>
+          </header>
+          <div class="chart-box h-sm">
+            <canvas id="chart-brecha-65" role="img" aria-label="Barras de la brecha entre Catamarca y Argentina en porcentaje de mayores de 65 años: −0,5 en 1970, −2,7 en 2001 y −1,7 en 2022."></canvas>
+          </div>
+          <p class="chart-note">Fuente: INDEC, Censos 1970–2022. Valores negativos: Catamarca tiene menos proporción de mayores que el país.</p>
+          <p class="insight"><strong>Lectura:</strong> la provincia envejece menos que el país, pero la diferencia se redujo de −2,7 pp en 2001 a −1,7 pp en 2022.</p>
+        </article>
+      </div>
+
+      <div class="data-panel">
+        <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-65">Ver tabla de mayores de 65</button>
+        <div class="table-panel" id="tabla-65" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 TERRITORIO ============ -->
+  <section class="chapter" id="territorio" aria-labelledby="territorio-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <p class="chapter-num">03</p>
+        <h2 id="territorio-title">Territorio y provincias</h2>
+        <p class="chapter-lead">Buenos Aires concentra el 38 % de la población y la Ciudad de Buenos Aires tiene una densidad 75.000 veces mayor que Tierra del Fuego. Catamarca es la vigésima jurisdicción por población y la decimoctava por densidad.</p>
+      </header>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>Ranking de provincias</h3>
+            <p class="card-sub">Catamarca queda resaltada. Cambiá la métrica para reordenar el ranking y activá la escala logarítmica cuando la densidad aplaste al resto.</p>
+          </div>
+          <div class="card-controls">
+            <label class="field">
+              <span>Métrica</span>
+              <select id="ranking-metric">
+                <option value="pob">Población 2022</option>
+                <option value="crec">Crecimiento 2010–2022</option>
+                <option value="dens">Densidad</option>
+                <option value="part">Participación en el país</option>
+              </select>
+            </label>
+            <label class="switch">
+              <input type="checkbox" id="ranking-log">
+              <span>Escala logarítmica</span>
+            </label>
+          </div>
+        </header>
+        <div class="chart-box h-xl">
+          <canvas id="chart-ranking" role="img" aria-label="Barras horizontales con las 24 jurisdicciones ordenadas por población en 2022; Catamarca figura en el puesto 20 con 429.562 habitantes."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. La escala logarítmica evita que la Ciudad de Buenos Aires aplaste al resto en densidad.</p>
+        <p class="insight"><strong>Lectura:</strong> las cinco primeras jurisdicciones reúnen el <span data-metric="top5">65,5</span> % de la población. Catamarca representa el <span data-metric="partPob">0,94</span> % del total nacional.</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-provincias">Ver tabla</button>
+          <div class="table-panel" id="tabla-provincias" hidden></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>Densidad y conectividad</h3>
+            <p class="card-sub">Cada punto es una provincia: personas por km² y porcentaje de hogares con internet.</p>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="disp-caba" checked>
+            <span>Incluir CABA</span>
+          </label>
+        </header>
+        <div class="chart-box h-md">
+          <canvas id="chart-dispersion" role="img" aria-label="Diagrama de dispersión entre densidad de población e internet en los hogares; la Ciudad de Buenos Aires es un punto extremo con 15.161 habitantes por kilómetro cuadrado y 90 por ciento de internet."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. Eje horizontal logarítmico. La correlación es 0,36 con CABA y −0,10 sin CABA: un solo punto cambia la conclusión.</p>
+        <p class="insight"><strong>Lectura:</strong> la densidad no explica por sí sola la conectividad. Sin la Ciudad de Buenos Aires, la relación desaparece.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 04 HOGARES ============ -->
+  <section class="chapter" id="hogares" aria-labelledby="hogares-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <p class="chapter-num">04</p>
+        <h2 id="hogares-title">Hogares y energía</h2>
+        <p class="chapter-lead">Con qué cocinan los hogares argentinos, qué servicios tienen y dónde se aparta Catamarca. La garrafa explica buena parte de la diferencia provincial: tres de cada cuatro hogares catamarqueños la usan como combustible principal.</p>
+      </header>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>Con qué cocinan los hogares</h3>
+            <p class="card-sub">Composición porcentual por provincia. El orden y la unidad se pueden cambiar; los combustibles, resaltar.</p>
+          </div>
+          <div class="card-controls">
+            <label class="field">
+              <span>Ordenar por</span>
+              <select id="cocina-order">
+                <option value="red">Gas de red</option>
+                <option value="garrafa">Garrafa</option>
+                <option value="lena">Leña</option>
+                <option value="alfabetico">Nombre</option>
+              </select>
+            </label>
+            <div class="segmented" role="group" aria-label="Unidad del gráfico de cocina" data-toggle="cocina-unit">
+              <button type="button" data-value="pct" aria-pressed="true">%</button>
+              <button type="button" data-value="abs" aria-pressed="false">Hogares</button>
+            </div>
+          </div>
+        </header>
+        <div class="fuel-chips" id="cocina-fuels" role="group" aria-label="Resaltar combustible">
+          <button type="button" data-fuel="all" aria-pressed="true">Todos</button>
+          <button type="button" data-fuel="electricidad" aria-pressed="false">Electricidad</button>
+          <button type="button" data-fuel="red" aria-pressed="false">Gas de red</button>
+          <button type="button" data-fuel="tubo" aria-pressed="false">Gas en tubo</button>
+          <button type="button" data-fuel="garrafa" aria-pressed="false">Garrafa</button>
+          <button type="button" data-fuel="lena" aria-pressed="false">Leña</button>
+          <button type="button" data-fuel="otro" aria-pressed="false">Otro</button>
+        </div>
+        <div class="chart-box h-xl">
+          <canvas id="chart-cocina" role="img" aria-label="Barras apiladas al cien por ciento con los combustibles para cocinar en las 24 provincias; Catamarca usa garrafa en el 75 por ciento de los hogares."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. Los porcentajes se calculan sobre el total de hogares de cada provincia.</p>
+        <p class="insight"><strong>Lectura:</strong> en el país el gas de red explica el <span data-metric="redPais">52,7</span> % de los hogares y la garrafa el <span data-metric="garrafaPais">38,9</span> %. En Catamarca se invierte: garrafa <span data-metric="garrafaCat">75,0</span> %, gas de red <span data-metric="redCat">15,3</span> %.</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-cocina">Ver tabla</button>
+          <div class="table-panel" id="tabla-cocina" hidden></div>
+        </div>
+      </article>
+
+      <div class="grid-2">
+        <article class="card">
+          <header class="card-head">
+            <div>
+              <h3>Una foto de la cocina</h3>
+              <p class="card-sub">Composición del combustible principal.</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Lugar del gráfico de dona" data-toggle="donut-place">
+              <button type="button" data-value="cat" aria-pressed="true">Catamarca</button>
+              <button type="button" data-value="ar" aria-pressed="false">País</button>
+            </div>
+          </header>
+          <div class="chart-box h-sm">
+            <canvas id="chart-donut" role="img" aria-label="Dona con la composición de combustibles para cocinar en Catamarca: garrafa 75 por ciento, gas de red 15,3, leña 3,4, gas en tubo 3,4, electricidad 2,8 y otro 0,1."></canvas>
+          </div>
+          <p class="chart-note">Fuente: INDEC, Censo 2022. La suma de las categorías cierra en 100 %.</p>
+        </article>
+
+        <article class="card">
+          <header class="card-head">
+            <div>
+              <h3>Servicios en los hogares</h3>
+              <p class="card-sub">Porcentaje de hogares con cada servicio. Tocá una columna para ordenar.</p>
+            </div>
+          </header>
+          <div class="heatmap" id="heatmap-servicios" role="group" aria-label="Mapa de calor de cobertura de servicios por provincia"></div>
+          <div class="heatmap-legend" aria-hidden="true">
+            <span>0 %</span><span class="heatmap-scale"></span><span>100 %</span>
+          </div>
+          <p class="chart-note">Fuente: INDEC, Censo 2022. El número está escrito en cada celda: el color no es la única codificación.</p>
+          <p class="insight"><strong>Lectura:</strong> Catamarca está 5.ª en agua de red (<span data-metric="aguaCat">93,8</span> %, empatada con Córdoba) pero 19.ª en gas de red (<span data-metric="redCat">15,3</span> %) y 18.ª en cloaca (<span data-metric="cloacaCat">51,6</span> %).</p>
+        </article>
+      </div>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>El perfil de Catamarca frente al país</h3>
+            <p class="card-sub">Cada fila compara el valor nacional con el provincial y muestra la brecha.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="Vista del perfil provincial" data-toggle="cvsp-view">
+            <button type="button" data-value="dumbbell" aria-pressed="true">Brechas</button>
+            <button type="button" data-value="radar" aria-pressed="false">Radar</button>
+          </div>
+        </header>
+        <div id="dumbbell" class="dumbbell-wrap"></div>
+        <div class="chart-box h-md" id="radar-wrap" hidden>
+          <canvas id="chart-radar" role="img" aria-label="Radar de seis indicadores que compara Argentina y Catamarca."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. Agua, cloaca, gas, internet y computadora son porcentajes de hogares; obra social es porcentaje de personas.</p>
+        <p class="insight"><strong>Lectura:</strong> la brecha más grande es el gas de red (<span data-metric="gasGap">−37,4</span> pp); la única a favor es el agua de red (<span data-metric="aguaGap">+8,8</span> pp).</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-cvsp">Ver tabla</button>
+          <div class="table-panel" id="tabla-cvsp" hidden></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 05 PERSONAS ============ -->
+  <section class="chapter" id="personas" aria-labelledby="personas-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <p class="chapter-num">05</p>
+        <h2 id="personas-title">Personas</h2>
+        <p class="chapter-lead">La pirámide de población muestra el peso de los adolescentes y el bajón de la natalidad reciente. La cobertura de salud, el sexo registrado y el recorrido educativo completan el retrato de la población.</p>
+      </header>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>La pirámide de población</h3>
+            <p class="card-sub">Mujeres a la derecha, varones a la izquierda. Total del país.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="Unidad de la pirámide" data-toggle="piramide-unit">
+            <button type="button" data-value="abs" aria-pressed="true">Personas</button>
+            <button type="button" data-value="pct" aria-pressed="false">% del total</button>
+          </div>
+        </header>
+        <div class="chart-box h-xl">
+          <canvas id="chart-piramide" role="img" aria-label="Pirámide de población por grupos quinquenales de edad: mujeres a la derecha y varones a la izquierda. El grupo 10 a 14 es el más numeroso."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. La suma por grupos de edad difiere del total en 5.705 personas (0,01 %), diferencia propia de la fuente.</p>
+        <p class="insight"><strong>Lectura:</strong> el 21,97 % de la población tiene hasta 14 años y el 11,91 % tiene 65 o más. La dependencia demográfica es del 51,2 %.</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-edades">Ver tabla</button>
+          <div class="table-panel" id="tabla-edades" hidden></div>
+        </div>
+      </article>
+
+      <div class="grid-2">
+        <article class="card">
+          <header class="card-head">
+            <div>
+              <h3>Cobertura de salud</h3>
+              <p class="card-sub">Argentina y Catamarca. Población en viviendas particulares.</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Unidad de cobertura de salud" data-toggle="salud-unit">
+              <button type="button" data-value="pct" aria-pressed="true">%</button>
+              <button type="button" data-value="abs" aria-pressed="false">Personas</button>
+            </div>
+          </header>
+          <div class="chart-box h-sm">
+            <canvas id="chart-salud" role="img" aria-label="Barras apiladas de cobertura de salud: en Argentina el 60,5 por ciento tiene obra social o prepaga, el 3,3 planes estatales y el 35,6 no tiene; en Catamarca, 56,3, 2,8 y 40,5."></canvas>
+          </div>
+          <p class="chart-note">Fuente: INDEC, Censo 2022. Las categorías suman 99,40 % en el país y 99,55 % en Catamarca: hay casos sin dato.</p>
+          <p class="insight"><strong>Lectura:</strong> el <span data-metric="sinSaludCat">40,5</span> % de la población catamarqueña no tiene cobertura de salud, 4,9 puntos más que el país.</p>
+        </article>
+
+        <article class="card">
+          <header class="card-head">
+            <div>
+              <h3>Sexo registrado al nacer</h3>
+              <p class="card-sub">Composición de la población total.</p>
+            </div>
+          </header>
+          <div class="chart-box h-sm">
+            <canvas id="chart-sexo" role="img" aria-label="Barras apiladas de sexo registrado al nacer: Argentina 51,65 por ciento mujeres y 48,35 varones; Catamarca 51,0 y 49,0."></canvas>
+          </div>
+          <p class="chart-note">Fuente: INDEC, Censo 2022. La fuente solo presenta dos categorías.</p>
+          <p class="insight"><strong>Lectura:</strong> la proporción de mujeres es levemente mayor en el país (<span data-metric="mujeresPais">51,65</span> %) que en Catamarca (<span data-metric="mujeresCat">51,0</span> %).</p>
+        </article>
+      </div>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>Hasta dónde llegó la escuela</h3>
+            <p class="card-sub">Población de 5 años y más que ya no asiste. Etapas acumuladas: cada una incluye a las siguientes.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="Modo del gráfico educativo" data-toggle="educacion-mode">
+            <button type="button" data-value="acum" aria-pressed="true">Acumulado</button>
+            <button type="button" data-value="perdida" aria-pressed="false">Pérdida por etapa</button>
+          </div>
+        </header>
+        <div class="chart-box h-md">
+          <canvas id="chart-educacion" role="img" aria-label="Barras horizontales acumuladas: 27,6 millones de personas asistieron a la escuela; 25,1 millones terminaron el primario o más; 14,9 millones el secundario o más; 5,4 millones terciario o universitario; 588 mil un posgrado."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. La base son 27.589.623 personas de 5 años y más que ya no asisten.</p>
+        <p class="insight"><strong>Lectura:</strong> el <span data-metric="eduSec">53,97</span> % terminó el secundario o más y el <span data-metric="eduPos">2,13</span> % llegó a un posgrado. Solo el 36,2 % de quienes completaron el secundario siguió estudiando.</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-educacion">Ver tabla</button>
+          <div class="table-panel" id="tabla-educacion" hidden></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>Nivel educativo alcanzado</h3>
+            <p class="card-sub">Máximo nivel, con desglose entre completo e incompleto. Total del país.</p>
+          </div>
+        </header>
+        <div class="chart-box h-md">
+          <canvas id="chart-nivel" role="img" aria-label="Barras divergentes por nivel educativo: incompleto a la izquierda y completo a la derecha. El secundario es el nivel más frecuente."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. «Sin instrucción» e «Ignorado» no tienen desglose y se muestran aparte.</p>
+        <p class="insight"><strong>Lectura:</strong> el secundario concentra el <span data-metric="secShare">41,9</span> % de la población de 5 años y más que ya no asiste; de ese total, <span data-metric="secCompleto">25,4</span> % lo completó.</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-nivel">Ver tabla</button>
+          <div class="table-panel" id="tabla-nivel" hidden></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 06 CATAMARCA ============ -->
+  <section class="chapter" id="catamarca" aria-labelledby="catamarca-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <p class="chapter-num">06</p>
+        <h2 id="catamarca-title">Catamarca en foco</h2>
+        <p class="chapter-lead">Los 16 departamentos suman 429.562 habitantes. Capital concentra el 43,52 % y, junto con Valle Viejo, Belén, Santa María y La Paz, reúne el 70,97 % de la población provincial.</p>
+      </header>
+
+      <div class="kpi-grid kpi-grid-4" aria-label="Cifras provinciales">
+        <article class="kpi kpi-small">
+          <p class="kpi-label">Departamento Capital</p>
+          <p class="kpi-value"><span data-metric="capitalShare">43,52</span> %</p>
+          <p class="kpi-note">de la población provincial</p>
+        </article>
+        <article class="kpi kpi-small">
+          <p class="kpi-label">Cinco departamentos</p>
+          <p class="kpi-value"><span data-metric="top5Deptos">70,97</span> %</p>
+          <p class="kpi-note">de la población provincial</p>
+        </article>
+        <article class="kpi kpi-small">
+          <p class="kpi-label">Crecen más que la provincia</p>
+          <p class="kpi-value"><span data-metric="deptosAbove">7</span> de 16</p>
+          <p class="kpi-note">con más de 16,8 % de crecimiento</p>
+        </article>
+        <article class="kpi kpi-small">
+          <p class="kpi-label">Crecimiento provincial</p>
+          <p class="kpi-value"><span data-metric="crecCat">16,8</span> %</p>
+          <p class="kpi-note">entre 2010 y 2022</p>
+        </article>
+      </div>
+
+      <article class="card">
+        <header class="card-head">
+          <div>
+            <h3>Los 16 departamentos</h3>
+            <p class="card-sub">Población 2022 y crecimiento. Capital aplasta la escala: probá las otras métricas.</p>
+          </div>
+          <label class="field">
+            <span>Métrica</span>
+            <select id="deptos-metric">
+              <option value="pob">Población 2022</option>
+              <option value="crec">Crecimiento 2010–2022</option>
+              <option value="abs">Variación absoluta</option>
+              <option value="part">Participación provincial</option>
+            </select>
+          </label>
+        </header>
+        <div class="chart-box h-lg">
+          <canvas id="chart-deptos" role="img" aria-label="Barras horizontales con la población de los 16 departamentos de Catamarca en 2022; Capital lidera con 186.947 habitantes."></canvas>
+        </div>
+        <p class="chart-note">Fuente: INDEC, Censo 2022. No hay superficie por departamento en la fuente: no se calcula densidad departamental.</p>
+        <p class="insight"><strong>Lectura:</strong> Antofagasta de la Sierra crece <span data-metric="antofGrowth">40,8</span> %, pero son solo <span data-metric="antofAbs">586</span> personas. Los porcentajes de bases chicas se leen junto al valor absoluto.</p>
+
+        <div class="data-panel">
+          <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-deptos">Ver tabla</button>
+          <div class="table-panel" id="tabla-deptos" hidden></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 07 METODOLOGIA ============ -->
+  <section class="chapter chapter-method" id="metodologia" aria-labelledby="metodologia-title">
+    <div class="wrap">
+      <header class="chapter-head">
+        <p class="chapter-num">07</p>
+        <h2 id="metodologia-title">Metodología y fuentes</h2>
+        <p class="chapter-lead">Todos los datos provienen de los resultados definitivos del Censo 2022 del INDEC. Las cifras derivadas se calculan en el navegador y cada gráfico tiene su tabla para verificarlas.</p>
+      </header>
+
+      <details class="acc" open>
+        <summary>Fuente y alcance</summary>
+        <div class="acc-body">
+          <p>La fuente principal es el <strong>Censo Nacional de Población, Hogares y Viviendas 2022</strong>, resultados definitivos publicados por el INDEC. La serie histórica 1869–2022 es una compilación de la Dirección General de Estadística y Censos de Entre Ríos.</p>
+          <p>El informe cubre las 24 jurisdicciones del país y los 16 departamentos de Catamarca. Las hojas de educación, edades y salud corresponden al total del país: la fuente no ofrece aperturas provinciales para esos temas.</p>
+          <p>Los datos de este sitio se generan desde un archivo Markdown con un script de Python y se publican como JSON. El Excel original no se usa en el sitio.</p>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>Definiciones y denominadores</summary>
+        <div class="acc-body">
+          <ul class="def-list">
+            <li><strong>Hogares:</strong> unidad de análisis de vivienda, servicios y combustible. Los porcentajes de servicios y cocina se calculan sobre el total de hogares de cada provincia.</li>
+            <li><strong>Personas:</strong> unidad de análisis de población, edad, sexo, educación y cobertura de salud. La cobertura corresponde a población en viviendas particulares.</li>
+            <li><strong>Puntos porcentuales (pp):</strong> diferencia entre dos porcentajes. No es lo mismo que un porcentaje de variación.</li>
+            <li><strong>Crecimiento intercensal:</strong> (población 2022 / población 2010 − 1) × 100.</li>
+            <li><strong>CAGR:</strong> tasa anual compuesta, (población final / inicial)^(1/años) − 1.</li>
+            <li><strong>Personas por hogar:</strong> población total dividida por cantidad de hogares.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>Controles de consistencia</summary>
+        <div class="acc-body">
+          <p>Los controles verifican que las sumas de las hojas cierren con los totales publicados. Cinco controles cierran exacto; tres muestran diferencias propias de la fuente y se informan sin corregirlas a mano.</p>
+          <div id="tabla-controles"></div>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>Limitaciones</summary>
+        <div class="acc-body">
+          <ol class="limit-list">
+            <li>No hay datos geográficos ni superficie por departamento: no se puede hacer un mapa ni calcular densidad departamental sin datos externos.</li>
+            <li>No hay aperturas provinciales de edad, salud ni educación: esas secciones son solo del total país.</li>
+            <li>Sexo registrado al nacer tiene dos categorías en la fuente; no se agregan categorías que no existen en los datos.</li>
+            <li>Las coberturas de salud suman 99,40 % en el país y 99,55 % en Catamarca, y las edades suman 5.705 personas menos que el total. Son diferencias de la fuente.</li>
+            <li>Las bases chicas inflan los porcentajes de crecimiento: Antofagasta de la Sierra crece 40,8 % con 586 personas.</li>
+            <li>La Ciudad de Buenos Aires es un valor extremo en densidad: los gráficos permiten incluirla o excluirla.</li>
+          </ol>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>Descargas y créditos</summary>
+        <div class="acc-body">
+          <p>Descargá el conjunto completo en JSON o los datos de cada tabla en CSV desde el botón «CSV» de cada sección.</p>
+          <p class="download-row">
+            <a class="btn-primary" href="assets/data/datos_censo_2022.json" download>Descargar JSON completo</a>
+            <a class="btn-link" href="https://censo.gob.ar/index.php/datos_definitivos/" target="_blank" rel="noopener">Datos definitivos del INDEC</a>
+          </p>
+          <p>Trabajo Práctico N.º 2 · IA Generativa · Nodo Tecnológico. Sitio construido con HTML, CSS y JavaScript; gráficos con Chart.js 4.4.7 (incluido localmente).</p>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand">Censo 2022 · Argentina en datos</p>
+      <p class="footer-note">Informe interactivo sobre los resultados definitivos del Censo Nacional de Población, Hogares y Viviendas 2022.</p>
+    </div>
+    <div>
+      <p class="footer-title">Fuente</p>
+      <p class="footer-note">INDEC. Censo 2022, resultados definitivos.<br>Serie histórica: DGEC de Entre Ríos.</p>
+    </div>
+    <div>
+      <p class="footer-title">Entrega</p>
+      <p class="footer-note">TP 2 · IA Generativa · Nodo Tecnológico<br><a href="https://github.com/rodrigo1601/analisiscenso" target="_blank" rel="noopener">Repositorio</a></p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>Datos del Censo 2022 · Actualizado el 06/12/2026</p>
+    <p><a href="#top">Volver arriba</a></p>
+  </div>
+</footer>
+
+<noscript>
+  <p class="noscript">Este informe necesita JavaScript para mostrar los gráficos. Las tablas de datos y los textos siguen disponibles en el documento Markdown del proyecto.</p>
+</noscript>
+
+<script src="vendor/chart.umd.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/format.js"></script>
+<script src="assets/js/tables.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/metrics.js"></script>
+<script src="assets/js/render-base.js"></script>
+<script src="assets/js/render-charts.js"></script>
+<script src="assets/js/render-house.js"></script>
+<script src="assets/js/render-tables.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
