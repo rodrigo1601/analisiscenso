@@ -1,8 +1,8 @@
-# Censo 2022 · Argentina en datos
+# Censo 2022 — Argentina en datos
 
 Informe interactivo sobre los resultados definitivos del **Censo Nacional de Población, Hogares y Viviendas 2022** (INDEC), con foco en la Argentina y en la provincia de Catamarca.
 
-Sitio estático de una sola página, sin framework ni paso de compilación. Se puede abrir directamente con `index.html` o publicar en cualquier hosting estático (Vercel, Netlify, GitHub Pages).
+Sitio estático de una sola página, sin framework ni paso de compilación. Puede abrirse directamente con `index.html` o publicarse en cualquier hosting estático (Vercel, Netlify, GitHub Pages).
 
 ## Contenido
 
@@ -11,7 +11,7 @@ Sitio estático de una sola página, sin framework ni paso de compilación. Se p
 - **02 Argentina en el tiempo** — serie de censos 1869–2022 y envejecimiento de la población.
 - **03 Territorio y provincias** — ranking de las 24 jurisdicciones y relación densidad–internet.
 - **04 Hogares y energía** — combustibles para cocinar, mapa de calor de servicios y perfil Catamarca vs. país.
-- **05 Personas** — pirámide de población, cobertura de salud, sexo registrado y recorrido educativo.
+- **05 Personas** — pirámide de población, cobertura de salud, sexo registrado y nivel educativo.
 - **06 Catamarca en foco** — los 16 departamentos, población y crecimiento.
 - **07 Metodología y fuentes** — definiciones, controles de consistencia, limitaciones y descargas.
 
@@ -38,23 +38,13 @@ analisiscenso/
 │       ├── render-house.js    # hogares, personas y departamentos
 │       ├── render-tables.js   # tablas de cada sección
 │       └── site.js            # interacciones y navegación
-├── tools/md_a_json.py         # generador Markdown → JSON
+├── tools/                     # utilidades de preparación de datos
 └── vendor/chart.umd.min.js    # Chart.js 4.4.7 (local, sin CDN)
-```
-
-## Datos
-
-La fuente es `../datos_censo_2022.md`, volcado del Excel oficial. El script `tools/md_a_json.py` genera `../datos_censo_2022.json`, que se copia a `assets/data/` para la descarga pública y se convierte en `assets/js/data.js` para el sitio. El Excel no se usa en tiempo de ejecución.
-
-Para regenerar los datos:
-
-```bash
-python tools/md_a_json.py
 ```
 
 ## Desarrollo local
 
-Abrir `index.html` en el navegador alcanza. Para probar rutas y descargas como en producción:
+Abrir `index.html` en el navegador es suficiente. Para probar rutas y descargas como en producción:
 
 ```bash
 python -m http.server 8000
@@ -64,7 +54,7 @@ Luego visitar <http://localhost:8000>.
 
 ## Publicación en Vercel
 
-1. Subir el repositorio a GitHub (`rodrigo1601/analisiscenso`).
+1. Subir el repositorio a GitHub.
 2. En Vercel, **Add New → Project** e importar el repositorio.
 3. Framework preset: **Other**. Build command: vacío. Output directory: `.`.
 4. Deploy.
@@ -75,5 +65,6 @@ Luego visitar <http://localhost:8000>.
 - Serie histórica: Dirección General de Estadística y Censos de Entre Ríos.
 - Gráficos: Chart.js 4.4.7 (MIT), incluido localmente.
 - Tipografías: IBM Plex Serif e IBM Plex Sans, incluidas localmente en `assets/fonts/`.
+- Autor: Ibañez Roberto Rodrigo.
 
-Trabajo Práctico N.º 2 · IA Generativa · Nodo Tecnológico.
+Trabajo Práctico N.º 2 — IA Generativa — Nodo Tecnológico.

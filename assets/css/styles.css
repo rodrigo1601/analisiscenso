@@ -18,6 +18,8 @@
   --positive:#1F7A63;
   --negative:#C24B3A;
   --focus:#1E6F93;
+  --highlight:#D4A017;
+  --highlight-soft:#F3E3A3;
 
   --serif:"IBM Plex Serif",Georgia,"Times New Roman",serif;
   --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -352,7 +354,7 @@ td .row-flag{display:inline-block;padding:1px 7px;border-radius:999px;font-size:
   min-height:30px;border:0;
 }
 .hm-cell.light{color:#14212B}
-.hm-row-focus .hm-prov{font-weight:700;color:var(--accent-strong)}
+.hm-row-focus .hm-prov{font-weight:700;color:#A07800}
 .heatmap-legend{display:flex;align-items:center;gap:8px;font-size:.7rem;color:var(--muted);margin-top:8px}
 .heatmap-scale{flex:1;height:8px;border-radius:999px;background:linear-gradient(90deg,#ECF1F4,#D2DEE6,#A9C4D8,#6A95B8,#2E6B97,#153A5C)}
 
@@ -366,7 +368,7 @@ td .row-flag{display:inline-block;padding:1px 7px;border-radius:999px;font-size:
 .db-gap.positive{fill:var(--positive)}
 .db-line{stroke:#C9D5DD;stroke-width:3}
 .db-dot-ar{fill:var(--brand)}
-.db-dot-cat{fill:var(--accent)}
+.db-dot-cat{fill:var(--highlight)}
 .db-head{font-family:var(--sans);font-size:10px;letter-spacing:.08em;text-transform:uppercase;fill:var(--muted)}
 
 /* ---------- Method ---------- */

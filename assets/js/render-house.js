@@ -702,7 +702,7 @@
         cell.style.color = heatText(bg);
         cell.textContent = F.n(value, 1);
         cell.setAttribute("aria-label", row.provincia + ", " + col.full + ": " + F.n(value, 1) + " por ciento");
-        if (row.provincia === "Catamarca") cell.style.outline = "2px solid " + P.accent;
+        if (row.provincia === "Catamarca") cell.style.outline = "2px solid " + P.highlight;
         host.appendChild(cell);
       });
     });

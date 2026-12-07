@@ -15,7 +15,7 @@
         labels: ["Catamarca", "Resto del país"],
         datasets: [{
           data: [M.pob.cat, M.pob.ar - M.pob.cat],
-          backgroundColor: ["#58B7BE", "rgba(255,255,255,.16)"],
+          backgroundColor: ["#D4A017", "rgba(255,255,255,.16)"],
           borderColor: ["#153A5C", "rgba(255,255,255,.06)"],
           borderWidth: 2,
           hoverOffset: 3
@@ -357,7 +357,7 @@
         return F.short(value);
       },
       colorFor: function (value, index) {
-        return list[index] && list[index].provincia === "Catamarca" ? P.accent : P.muted;
+        return list[index] && list[index].provincia === "Catamarca" ? "#A07800" : P.muted;
       }
     });
   }
@@ -380,7 +380,7 @@
       return F.short(value);
     };
     chart.$valueLabels.colorFor = function (value, index) {
-      return list[index] && list[index].provincia === "Catamarca" ? P.accent : P.muted;
+      return list[index] && list[index].provincia === "Catamarca" ? "#A07800" : P.muted;
     };
     chart.options.scales.x.ticks.callback = function (value) {
       if (R.S.rankingMetric === "crec") return F.n(value, 0) + "%";
@@ -410,7 +410,7 @@
           pointRadius: points.map(function (point) { return point.provincia === "Catamarca" ? 7 : 5; }),
           pointHoverRadius: 8,
           pointBackgroundColor: points.map(function (point) {
-            return point.provincia === "Catamarca" ? P.accent : R.rgba(P.brand, 0.72);
+            return point.provincia === "Catamarca" ? P.highlight : R.rgba(P.brand, 0.72);
           }),
           pointBorderColor: points.map(function (point) {
             return point.provincia === "Catamarca" ? "#fff" : R.rgba(P.brand, 0.25);
@@ -460,7 +460,7 @@
       return point.provincia === "Catamarca" ? 7 : 5;
     });
     chart.data.datasets[0].pointBackgroundColor = points.map(function (point) {
-      return point.provincia === "Catamarca" ? P.accent : R.rgba(P.brand, 0.72);
+      return point.provincia === "Catamarca" ? P.highlight : R.rgba(P.brand, 0.72);
     });
     chart.update();
   };

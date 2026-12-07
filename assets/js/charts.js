@@ -88,6 +88,8 @@
       brandSoft: "rgba(21,58,92,.72)",
       accent: "#0F7F87",
       accentSoft: "#7BC7CC",
+      highlight: "#D4A017",
+      highlightSoft: "rgba(212,160,23,.18)",
       ink: "#14212B",
       muted: "#5C6973",
       line: "#C9D5DD",

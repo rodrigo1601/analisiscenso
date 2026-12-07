@@ -74,7 +74,7 @@
 
   R.barColors = function (list) {
     return list.map(function (row) {
-      return row.provincia === "Catamarca" ? P.accent : R.rgba(P.brand, 0.78);
+      return row.provincia === "Catamarca" ? P.highlight : R.rgba(P.brand, 0.78);
     });
   };
 

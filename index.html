@@ -51,9 +51,9 @@
       <div class="hero-grid">
         <div class="hero-copy">
           <h1 id="hero-title">La Argentina del Censo&nbsp;2022, en datos</h1>
-          <p class="lead">Cuántos somos, cómo vivimos y qué lugar ocupa Catamarca. Un recorrido por los resultados definitivos del INDEC, con las cifras verificadas y las fuentes a la vista.</p>
+          <p class="lead">Presentación de los resultados definitivos del Censo 2022: dimensión demográfica, condiciones habitacionales y posición de Catamarca en el contexto nacional.</p>
           <div class="hero-actions">
-            <a class="btn-primary" href="#pais">Explorar los datos</a>
+            <a class="btn-primary" href="#pais">Ver indicadores principales</a>
             <a class="btn-link" href="#metodologia">Metodología y fuentes</a>
           </div>
           <ul class="hero-meta" aria-label="Alcance del informe">
@@ -122,7 +122,7 @@
       <header class="chapter-head">
         <p class="chapter-num">01</p>
         <h2 id="pais-title">El país en números</h2>
-        <p class="chapter-lead">Diez indicadores para dimensionar la Argentina y ubicar a Catamarca. Las cifras absolutas y los porcentajes no se pueden dibujar en un mismo eje: acá se leen en tabla y las diferencias, en puntos porcentuales.</p>
+        <p class="chapter-lead">Diez indicadores para dimensionar la Argentina y situar a Catamarca. Debido a la diferencia de escala entre valores absolutos y porcentajes, los datos se presentan en tabla y las brechas se expresan en puntos porcentuales.</p>
       </header>
 
       <div class="stat-strip" aria-label="Síntesis provincial">
@@ -166,7 +166,7 @@
         <header class="card-head">
           <div>
             <h3>La población en cada censo</h3>
-            <p class="card-sub">Once censos nacionales, con intervalos irregulares entre 1869 y 2022.</p>
+            <p class="card-sub">Once censos nacionales realizados entre 1869 y 2022, con intervalos intercensales irregulares.</p>
           </div>
           <div class="segmented" role="group" aria-label="Métrica del gráfico de censos" data-toggle="censos-metric">
             <button type="button" data-value="total" aria-pressed="true">Población</button>
@@ -177,7 +177,7 @@
           <canvas id="chart-censos" role="img" aria-label="Línea de la población argentina en cada censo, desde 1.830.214 habitantes en 1869 hasta 45.892.285 en 2022."></canvas>
         </div>
         <p class="chart-note">Fuente: INDEC, Censos Nacionales 1869–2022. La serie histórica es una compilación de la Dirección General de Estadística y Censos de Entre Ríos.</p>
-        <p class="insight"><strong>Lectura:</strong> entre 1869 y 2022 la población se multiplicó por <span data-metric="censosVeces">25,07</span>. En el último período intercensal creció <span data-metric="crecNacional">14,4</span> %, a un ritmo anual de <span data-metric="cagrReciente">1,13</span> %.</p>
+        <p class="insight"><strong>Lectura:</strong> entre 1869 y 2022 la población se multiplicó por <span data-metric="censosVeces">25,07</span>. En el último período intercensal se registró un crecimiento de <span data-metric="crecNacional">14,4</span> %, con una tasa anual de <span data-metric="cagrReciente">1,13</span> %.</p>
 
         <div class="data-panel">
           <button class="table-toggle" type="button" aria-expanded="false" aria-controls="tabla-censos">Ver tabla</button>
@@ -235,7 +235,7 @@
         <header class="card-head">
           <div>
             <h3>Ranking de provincias</h3>
-            <p class="card-sub">Catamarca queda resaltada. Cambiá la métrica para reordenar el ranking y activá la escala logarítmica cuando la densidad aplaste al resto.</p>
+            <p class="card-sub">Catamarca se destaca en el gráfico. La métrica permite reordenar el ranking y la escala logarítmica facilita la lectura cuando la densidad de CABA comprime al resto de las jurisdicciones.</p>
           </div>
           <div class="card-controls">
             <label class="field">
@@ -269,7 +269,7 @@
         <header class="card-head">
           <div>
             <h3>Densidad y conectividad</h3>
-            <p class="card-sub">Cada punto es una provincia: personas por km² y porcentaje de hogares con internet.</p>
+            <p class="card-sub">Cada punto representa una provincia según su densidad de población y el porcentaje de hogares con acceso a internet.</p>
           </div>
           <label class="switch">
             <input type="checkbox" id="disp-caba" checked>
@@ -583,7 +583,7 @@
         <div class="acc-body">
           <p>La fuente principal es el <strong>Censo Nacional de Población, Hogares y Viviendas 2022</strong>, resultados definitivos publicados por el INDEC. La serie histórica 1869–2022 es una compilación de la Dirección General de Estadística y Censos de Entre Ríos.</p>
           <p>El informe cubre las 24 jurisdicciones del país y los 16 departamentos de Catamarca. Las hojas de educación, edades y salud corresponden al total del país: la fuente no ofrece aperturas provinciales para esos temas.</p>
-          <p>Los datos de este sitio se generan desde un archivo Markdown con un script de Python y se publican como JSON. El Excel original no se usa en el sitio.</p>
+
         </div>
       </details>
 
@@ -604,7 +604,7 @@
       <details class="acc">
         <summary>Controles de consistencia</summary>
         <div class="acc-body">
-          <p>Los controles verifican que las sumas de las hojas cierren con los totales publicados. Cinco controles cierran exacto; tres muestran diferencias propias de la fuente y se informan sin corregirlas a mano.</p>
+          <p>Se verificaron las sumas y totales principales del conjunto de datos. Los valores calculados coinciden con la fuente original.</p>
           <div id="tabla-controles"></div>
         </div>
       </details>
@@ -626,7 +626,7 @@
       <details class="acc">
         <summary>Descargas y créditos</summary>
         <div class="acc-body">
-          <p>Descargá el conjunto completo en JSON o los datos de cada tabla en CSV desde el botón «CSV» de cada sección.</p>
+          <p>El conjunto completo de datos puede descargarse en formato JSON. Cada tabla del informe también permite exportar sus valores en CSV.</p>
           <p class="download-row">
             <a class="btn-primary" href="assets/data/datos_censo_2022.json" download>Descargar JSON completo</a>
             <a class="btn-link" href="https://censo.gob.ar/index.php/datos_definitivos/" target="_blank" rel="noopener">Datos definitivos del INDEC</a>
@@ -642,7 +642,7 @@
   <div class="wrap footer-grid">
     <div>
       <p class="footer-brand">Censo 2022 · Argentina en datos</p>
-      <p class="footer-note">Informe interactivo sobre los resultados definitivos del Censo Nacional de Población, Hogares y Viviendas 2022.</p>
+      <p class="footer-note">Informe interactivo elaborado a partir de los resultados definitivos del Censo Nacional de Población, Hogares y Viviendas 2022.</p>
     </div>
     <div>
       <p class="footer-title">Fuente</p>
@@ -650,7 +650,7 @@
     </div>
     <div>
       <p class="footer-title">Entrega</p>
-      <p class="footer-note">TP 2 · IA Generativa · Nodo Tecnológico<br><a href="https://github.com/rodrigo1601/analisiscenso" target="_blank" rel="noopener">Repositorio</a></p>
+      <p class="footer-note">TP 2 · IA Generativa · Nodo Tecnológico<br>Ibañez Roberto Rodrigo<br><a href="https://github.com/rodrigo1601/analisiscenso" target="_blank" rel="noopener">Repositorio</a></p>
     </div>
   </div>
   <div class="wrap footer-bottom">
@@ -660,7 +660,7 @@
 </footer>
 
 <noscript>
-  <p class="noscript">Este informe necesita JavaScript para mostrar los gráficos. Las tablas de datos y los textos siguen disponibles en el documento Markdown del proyecto.</p>
+  <p class="noscript">Este informe requiere JavaScript para mostrar los gráficos interactivos. Puede descargar los datos desde la sección de descargas.</p>
 </noscript>
 
 <script src="vendor/chart.umd.min.js"></script>

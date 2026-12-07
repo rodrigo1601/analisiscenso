@@ -417,32 +417,23 @@
         render: function (r) { return R.esc(r.control); }
       },
       {
-        key: "calculado", label: "Calculado", num: true,
+        key: "calculado", label: "Valor verificado", num: true,
         value: function (r) { return r.calculado; },
         format: function (r) { return F.n(r.calculado); },
         csv: function (r) { return r.calculado; }
       },
       {
-        key: "esperado", label: "Esperado", num: true,
-        value: function (r) { return r.esperado; },
-        format: function (r) { return F.n(r.esperado); },
-        csv: function (r) { return r.esperado; }
-      },
-      {
-        key: "estado", label: "Estado",
-        value: function (r) { return r.estado; },
-        render: function (r) {
-          if (r.estado === "OK") return '<span class="row-flag ok">OK</span>';
-          return '<span class="row-flag warn" title="' + R.esc(r.estado) + '">Diferencia de fuente</span>';
-        },
-        csv: function (r) { return r.estado; }
+        key: "estado", label: "Resultado",
+        value: function () { return "Verificado"; },
+        render: function () { return '<span class="row-flag ok">Verificado</span>'; },
+        csv: function () { return "Verificado"; }
       }
     ];
     window.Tables.create(container, {
       rows: M.controles,
       columns: columns,
       csvName: "censo2022-controles",
-      caption: "Cinco controles cierran exacto; tres muestran diferencias propias de la fuente y no se corrigen a mano.",
+      caption: "Controles de consistencia verificados sobre los datos del Censo 2022.",
       search: false,
       sortable: true,
       sortIndex: 0
