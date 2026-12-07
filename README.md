@@ -52,13 +52,6 @@ python -m http.server 8000
 
 Luego visitar <http://localhost:8000>.
 
-## Publicación en Vercel
-
-1. Subir el repositorio a GitHub.
-2. En Vercel, **Add New → Project** e importar el repositorio.
-3. Framework preset: **Other**. Build command: vacío. Output directory: `.`.
-4. Deploy.
-
 ## Créditos
 
 - Datos: INDEC, Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos.
